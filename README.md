@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✈️ TripMate AI
+#  TripMate AI
 
 ### A multi-agent travel planner built with LangGraph and MCP
 
@@ -19,12 +19,12 @@
 
 ## ✨ Features
 
-- 🧠 **Supervisor agent** picks only the specialists each request needs
-- 🛡️ **Input guardrail** blocks off-topic and harmful requests (it allows the request if the check itself fails)
-- 🙋 **Human-in-the-loop**: approve the draft or ask for changes
-- 🔌 **MCP tools** for flights, web search and weather
-- 💾 **PostgreSQL checkpoints** save each thread’s state, so a paused run can resume
-- 🌙 **Web UI** with Copy and Download PDF
+-  **Supervisor agent** picks only the specialists each request needs
+-  **Input guardrail** blocks off-topic and harmful requests (it allows the request if the check itself fails)
+-  **Human-in-the-loop**: approve the draft or ask for changes
+-  **MCP tools** for flights, web search and weather
+-  **PostgreSQL checkpoints** save each thread’s state, so a paused run can resume
+-  **Web UI** with Copy and Download PDF
 
 ## 🏗️ How it works
 
@@ -39,7 +39,7 @@ flowchart TD
     end
     A --> I[🗺️ Itinerary draft]
     I --> R{{🙋 Human review}}
-    R -- approve or give feedback --> Z[✅ Final plan]
+    R -- approve or give feedback --> Z[Final plan]
 ```
 
 The supervisor can skip any of the first four specialists. The itinerary agent always runs. Feedback is applied once by the final agent.
@@ -92,7 +92,7 @@ The app adds `sslmode=require` to the database URL. For a local database without
 python app.py
 ```
 
-Open **http://127.0.0.1:8000** 🎉
+Open **http://127.0.0.1:8000**
 
 ## 💬 Try these
 
