@@ -122,25 +122,21 @@ Open **http://127.0.0.1:8000** 🎉
 
 ## 📈 Project evolution
 
-<details>
-<summary><b>Part 1:</b> Multi-agent system without MCP</summary>
+### Part 1: Multi-agent system without MCP
 
 ![Part 1](docs/part1.png)
-</details>
 
-<details>
-<summary><b>Part 2:</b> Adding MCP</summary>
+### Part 2: Adding MCP
 
 ![Part 2](docs/part2.png)
-</details>
 
-<details>
-<summary><b>Part 3:</b> Supervisor, guardrails and human-in-the-loop</summary>
+### Part 3: Supervisor, guardrails and human-in-the-loop
 
-![Part 3](docs/part3.png)
+<p align="center">
+  <img src="docs/part3.png" alt="TripMate AI architecture" width="900">
+</p>
 
 *Design diagram. The flow under “How it works” reflects the current code.*
-</details>
 
 ## 🛣️ Roadmap
 
